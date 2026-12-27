@@ -85,4 +85,16 @@ export const guides = {
       "2026 Sim Updates 5 through 7.4 brought major Career/HOTAS fixes, DA40 NG brake tuning, WASM memory reductions, Safe Mode recovery, and the free return of National Championship Air Races.",
     sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
   },
+  "/fsltl-freeware-xbox": {
+    label: "FSLTL, Freeware & Xbox",
+    answer:
+      "Use Dev Mode Display FPS to identify MainThread vs GPU limits, shrink FSLTL liveries by ~80% with Downscaler, cap concurrent traffic at 50–60, and pair Xbox Series X with VRR.",
+    sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
+  },
+  "/ils-autopilot-guide": {
+    label: "Autopilot & ILS Guide",
+    answer:
+      "Trim level first before engaging G1000 AP (ALT → HDG/NAV → VS/FLC → AP). For ILS approaches, tune NAV1, intercept below the glideslope at ≤30°, press APR/APP, and disconnect around 100–200 ft to flare.",
+    sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
+  },
 } as const;

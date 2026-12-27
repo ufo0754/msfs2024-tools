@@ -12,6 +12,8 @@ Steam App ID: 2537590
 - /career-s-rank-certifications : Career Mode certification order, line-item maintenance savings & S-Rank tips
 - /tod-crosswind-calculator : Interactive Top of Descent (3:1 rule) & runway crosswind/headwind calculator
 - /sim-updates-patch-notes : 2026 Sim Update 5, SU6 (1.8.14.0), SU7 (1.9.18.0) & SU7.4 patch highlights
+- /fsltl-freeware-xbox : FSLTL Downscaler VRAM savings (~80%), Dev Mode bottleneck triage & Xbox Series X tuning
+- /ils-autopilot-guide : G1000 autopilot activation order & 5-step ILS glideslope landing guide
 - /vram-stutter-fix : 8GB/12GB VRAM overflow and rolling cache stutter fixes
 - /vr-openxr-guide : VR OpenXR tuning for Quest 3, Pimax, and Reverb G2
 - /autofps-presets : Dynamic ground/cruise TLOD and OLOD presets
