@@ -73,4 +73,16 @@ export const guides = {
       "Skip non-essential early ratings until your first Cargo company is profitable, inspect Delegated Maintenance line-by-line to save credits, and fly No-Skip legs cleanly to stack S-Rank multipliers.",
     sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
   },
+  "/tod-crosswind-calculator": {
+    label: "TOD & Crosswind Calculator",
+    answer:
+      "Use the 3-to-1 rule (3 NM per 1,000 ft to lose plus deceleration buffer) to find your Top of Descent, multiply ground speed by 5 for a 3° glide rate, and verify runway crosswind limits before approach.",
+    sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
+  },
+  "/sim-updates-patch-notes": {
+    label: "Sim Updates (SU5–SU7.4)",
+    answer:
+      "2026 Sim Updates 5 through 7.4 brought major Career/HOTAS fixes, DA40 NG brake tuning, WASM memory reductions, Safe Mode recovery, and the free return of National Championship Air Races.",
+    sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
+  },
 } as const;

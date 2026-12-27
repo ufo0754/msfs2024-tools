@@ -15,6 +15,8 @@ export function Footer() {
             <Link href="/passive-income-chart" className="hover:underline">Passive Income</Link>
             <Link href="/community-folder-simbrief" className="hover:underline">SimBrief &amp; Folder</Link>
             <Link href="/career-s-rank-certifications" className="hover:underline">S-Rank Guide</Link>
+            <Link href="/tod-crosswind-calculator" className="hover:underline">TOD &amp; Crosswind</Link>
+            <Link href="/sim-updates-patch-notes" className="hover:underline">Sim Updates</Link>
             <Link href="/controls-hotas-mapping" className="hover:underline">HOTAS</Link>
             <Link href="/pc-crash-troubleshooting" className="hover:underline">CTD Fix</Link>
             <Link href="/about" className="hover:underline">About</Link>

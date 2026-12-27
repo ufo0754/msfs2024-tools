@@ -10,6 +10,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/passive-income-chart`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/community-folder-simbrief`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.95 },
     { url: `${base}/career-s-rank-certifications`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.9 },
+    { url: `${base}/tod-crosswind-calculator`, lastModified: "2026-12-27", changeFrequency: "weekly", priority: 0.95 },
+    { url: `${base}/sim-updates-patch-notes`, lastModified: "2026-12-27", changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/vram-stutter-fix`, lastModified: "2026-12-26", changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/vr-openxr-guide`, lastModified: "2026-12-26", changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/autofps-presets`, lastModified: "2026-12-25", changeFrequency: "monthly", priority: 0.85 },
