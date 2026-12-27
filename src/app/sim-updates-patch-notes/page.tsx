@@ -45,6 +45,26 @@ export default function SimUpdatesPage() {
           </tbody>
         </table>
       </div>
+      <section className="rounded-2xl border p-5 space-y-2 text-xs leading-relaxed" style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)", color: "var(--ap-muted)" }}>
+        <h2 className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>Official Release Sources</h2>
+        <ul className="list-disc space-y-1.5 pl-5">
+          <li>
+            <a className="underline underline-offset-2" style={{ color: "var(--ap-text)" }} href="https://store.steampowered.com/news/app/2537590/view/679640408561549576" target="_blank" rel="noopener noreferrer">
+              Sim Update 7.2 Release Notes [1.9.24.0] - Available Now (Nov 5, 2026)
+            </a>
+          </li>
+          <li>
+            <a className="underline underline-offset-2" style={{ color: "var(--ap-text)" }} href="https://store.steampowered.com/news/app/2537590/view/688650672310059881" target="_blank" rel="noopener noreferrer">
+              December 10th, 2026 MSFS Weekly Briefing
+            </a>
+          </li>
+          <li>
+            <a className="underline underline-offset-2" style={{ color: "var(--ap-text)" }} href="https://store.steampowered.com/news/app/2537590" target="_blank" rel="noopener noreferrer">
+              Official MSFS 2024 Steam News Hub
+            </a>
+          </li>
+        </ul>
+      </section>
       <GuideFaq items={FAQS} />
     </div>
   );
