@@ -12,6 +12,7 @@ export function Footer() {
           </div>
           <div className="flex flex-wrap gap-4">
             <Link href="/rtx-40-50-settings" className="hover:underline">RTX 40/50</Link>
+            <Link href="/passive-income-chart" className="hover:underline">Passive Income</Link>
             <Link href="/controls-hotas-mapping" className="hover:underline">HOTAS</Link>
             <Link href="/pc-crash-troubleshooting" className="hover:underline">CTD Fix</Link>
             <Link href="/about" className="hover:underline">About</Link>

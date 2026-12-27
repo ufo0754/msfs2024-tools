@@ -55,4 +55,10 @@ export const guides = {
       "When CTDs occur after updates, temporarily rename your Community folder, clear GPU shader cache, and test a default Cessna 172 at a rural airstrip before re-enabling add-ons.",
     sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
   },
+  "/passive-income-chart": {
+    label: "Passive Income Chart",
+    answer:
+      "Community tracking shows passive income scales with active playtime, aircraft type, and company branch. Affordable workhorses like the Cessna 172 and Cessna 208B Grand Caravan EX typically pay back faster than ultra-expensive jets.",
+    sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
+  },
 } as const;
