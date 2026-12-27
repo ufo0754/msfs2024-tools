@@ -1,5 +1,6 @@
 "use client";
 
+import { Plane } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { SITE_CONFIG } from "@/lib/site";
@@ -20,7 +21,7 @@ export function Navbar() {
     <header className="sticky top-0 z-40 border-b backdrop-blur-xl transition-colors" style={{ backgroundColor: "var(--ap-nav-bg)", borderColor: "var(--ap-border)" }}>
       <div className="mx-auto flex h-12 max-w-5xl items-center justify-between gap-3 px-4 sm:px-6">
         <Link href="/" className="flex shrink-0 items-center gap-2 transition-opacity hover:opacity-80" style={{ color: "var(--ap-text)" }}>
-          <span className="flex h-6 w-6 items-center justify-center rounded-md text-[10px] font-bold" style={{ backgroundColor: "var(--ap-accent)", color: "#fff" }}>MS</span>
+          <Plane aria-hidden="true" className="insignia" />
           <span className="text-[13px] font-semibold tracking-tight">{SITE_CONFIG.name}</span>
         </Link>
         <div className="flex items-center gap-3 sm:gap-5">
@@ -32,7 +33,7 @@ export function Navbar() {
                   key={item.href}
                   href={item.href}
                   aria-current={active ? "page" : undefined}
-                  onClick={(e) => { if (active) e.preventDefault(); }}
+                  onClick={(e) => { if (active && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) e.preventDefault(); }}
                   className={`${idx >= 3 ? "hidden md:inline" : "inline"} text-xs font-medium transition-opacity hover:opacity-80`}
                   style={{
                     color: active ? "var(--ap-accent)" : "var(--ap-text)",

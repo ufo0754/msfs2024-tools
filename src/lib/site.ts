@@ -7,7 +7,7 @@ export const SITE_CONFIG = {
     "Interactive Microsoft Flight Simulator 2024 planning tools: estimate GPU VRAM usage before flights, tune TLOD/OLOD and VR OpenXR presets, and calculate Career Mode aircraft break-even ROI.",
   email: "hello@msfs2024tools.com",
   themeKey: "msfs24_theme",
-  clarityProjectId: process.env.NEXT_PUBLIC_CLARITY_ID || "",
+  clarityProjectId: process.env.NEXT_PUBLIC_CLARITY_ID || "zzjy80bflb",
   sameAs: (process.env.NEXT_PUBLIC_SAME_AS ?? "")
     .split(",")
     .map((u) => u.trim())

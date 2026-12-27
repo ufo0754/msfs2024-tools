@@ -59,10 +59,10 @@ export function CareerRoiClient() {
         </label>
       </div>
 
-      <div className="grid gap-3 sm:grid-cols-2">
+      <div aria-live="polite" className="readouts grid gap-3 sm:grid-cols-2">
         <div className="rounded-xl border p-4" style={{ backgroundColor: "var(--ap-recessed)", borderColor: "var(--ap-border)" }}>
           <p className="text-xs" style={{ color: "var(--ap-muted)" }}>Net Profit per Flight Hour</p>
-          <p className="mt-1 text-2xl font-bold font-mono" style={{ color: result.netPerHour >= 0 ? "#10b981" : "#ef4444" }}>
+          <p className="mt-1 text-2xl font-bold font-mono" style={{ color: result.netPerHour >= 0 ? "var(--ok)" : "var(--risk)" }}>
             {result.netPerHour.toLocaleString()} Cr/hr
           </p>
         </div>

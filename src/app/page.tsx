@@ -25,19 +25,13 @@ const FAQS = [
 export default function HomePage() {
   return (
     <div className="mx-auto max-w-5xl space-y-8 px-4 py-8 sm:px-6 sm:py-12">
-      <div className="space-y-3">
-        <p className="text-xs font-semibold uppercase tracking-widest" style={{ color: "var(--ap-accent)" }}>
-          VRAM Budget · VR OpenXR · Career ROI
-        </p>
-        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
-          MSFS 2024 VRAM Budget &amp; TLOD Optimizer
-        </h1>
-        <p className="max-w-2xl text-sm leading-relaxed" style={{ color: "var(--ap-muted)" }}>
-          Size your GPU VRAM margin before switching aircraft, airports, or VR headsets—and keep Career Mode profitable with our editable ROI calculator.
-        </p>
-        <div className="flex flex-wrap gap-2.5 pt-1">
-          <Link href="/career-roi-calculator" className="rounded-lg px-4 py-2 text-xs font-semibold text-white" style={{ backgroundColor: "var(--ap-accent)" }}>Career ROI Calculator</Link>
-          <Link href="/vr-openxr-guide" className="rounded-lg border px-4 py-2 text-xs font-semibold" style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}>VR OpenXR Guide</Link>
+      <div className="panorama">
+        <p>Microsoft Flight Simulator 2024</p>
+        <h1>MSFS 2024 VRAM Budget &amp; TLOD Optimizer</h1>
+        <p>Estimate video memory use and tune terrain detail for your aircraft and display.</p>
+        <div>
+          <Link href="/career-roi-calculator">Career ROI Calculator ↗</Link>
+          <Link href="/vr-openxr-guide">VR OpenXR Guide ↗</Link>
         </div>
       </div>
 
