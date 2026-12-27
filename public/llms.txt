@@ -8,6 +8,8 @@ Steam App ID: 2537590
 - /career-roi-calculator : Career Mode aircraft break-even ROI calculator (editable presets)
 - /career-companies-guide : Career companies, starter C172 discount, and scaling roadmap
 - /passive-income-chart : Community passive income fleet chart (Caravan EX, C172, DA62, ES-30, PC-12) & insurance tips
+- /community-folder-simbrief : MS Store & Steam Community folder path copy tool, SimBrief EFB import fix & Rolling Cache guide
+- /career-s-rank-certifications : Career Mode certification order, line-item maintenance savings & S-Rank tips
 - /vram-stutter-fix : 8GB/12GB VRAM overflow and rolling cache stutter fixes
 - /vr-openxr-guide : VR OpenXR tuning for Quest 3, Pimax, and Reverb G2
 - /autofps-presets : Dynamic ground/cruise TLOD and OLOD presets

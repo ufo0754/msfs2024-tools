@@ -61,4 +61,16 @@ export const guides = {
       "Community tracking shows passive income scales with active playtime, aircraft type, and company branch. Affordable workhorses like the Cessna 172 and Cessna 208B Grand Caravan EX typically pay back faster than ultra-expensive jets.",
     sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
   },
+  "/community-folder-simbrief": {
+    label: "Community Folder & SimBrief",
+    answer:
+      "Use the exact MS Store or Steam Community folder path to install freeware and the SimBrief EFB app. Clear World Map waypoints before importing inside the cockpit tablet, and size Rolling Cache between 20 GB and 64 GB.",
+    sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
+  },
+  "/career-s-rank-certifications": {
+    label: "S-Rank & Certifications",
+    answer:
+      "Skip non-essential early ratings until your first Cargo company is profitable, inspect Delegated Maintenance line-by-line to save credits, and fly No-Skip legs cleanly to stack S-Rank multipliers.",
+    sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
+  },
 } as const;
