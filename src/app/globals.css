@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --ap-bg: #07111f;
+  --ap-surface: #0e1c31;
+  --ap-surface-hover: #142742;
+  --ap-recessed: rgba(6, 14, 26, 0.76);
+  --ap-border: rgba(125, 179, 240, 0.18);
+  --ap-text: #eef6ff;
+  --ap-muted: #98b3cf;
+  --ap-accent: #0ea5e9;
+  --ap-accent-strong: #0284c7;
+  --ap-nav-bg: rgba(7, 17, 31, 0.88);
+  --ap-footer-bg: #050b14;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --ap-bg: #f4f8fc;
+  --ap-surface: #ffffff;
+  --ap-surface-hover: #eaf2fa;
+  --ap-recessed: #ebf2f9;
+  --ap-border: rgba(14, 52, 92, 0.14);
+  --ap-text: #0a1b2e;
+  --ap-muted: #45607c;
+  --ap-accent: #0284c7;
+  --ap-accent-strong: #0369a1;
+  --ap-nav-bg: rgba(244, 248, 252, 0.9);
+  --ap-footer-bg: #e9f1f8;
+}
+
+body {
+  background-color: var(--ap-bg);
+  color: var(--ap-text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", var(--font-geist-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+button:not(:disabled),
+summary,
+select {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ap-accent);
+  outline-offset: 2px;
+}

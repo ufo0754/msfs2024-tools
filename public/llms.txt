@@ -1,0 +1,15 @@
+# MSFS 2024 Tools — VRAM Budget & Career Mode ROI Calculator
+> Unofficial Microsoft Flight Simulator 2024 planning calculators and performance guides.
+Site: https://www.msfs2024tools.com
+Steam App ID: 2537590
+
+## Core Tools & Guides
+- / : Interactive VRAM Budget, TLOD/OLOD & VR OpenXR Optimizer
+- /career-roi-calculator : Career Mode aircraft break-even ROI calculator (editable presets)
+- /career-companies-guide : Career companies, starter C172 discount, and scaling roadmap
+- /vram-stutter-fix : 8GB/12GB VRAM overflow and rolling cache stutter fixes
+- /vr-openxr-guide : VR OpenXR tuning for Quest 3, Pimax, and Reverb G2
+- /autofps-presets : Dynamic ground/cruise TLOD and OLOD presets
+- /rtx-40-50-settings : RTX 40 and 50 series DLSS and Frame Generation tuning
+- /controls-hotas-mapping : Per-aircraft HOTAS, yoke, and rudder mapping tips
+- /pc-crash-troubleshooting : CTD, shader cache, and Community folder triage

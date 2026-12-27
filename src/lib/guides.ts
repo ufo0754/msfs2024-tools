@@ -1,0 +1,58 @@
+export const reviewedOn = "2026-12-27";
+
+export const guides = {
+  "/": {
+    label: "VRAM & TLOD Optimizer",
+    answer:
+      "MSFS 2024 streams scenery dynamically, which pushes 8 GB GPUs into VRAM overflow stutters at 1440p, 4K, or VR. Lower Texture Resolution, Off-Screen Terrain Pre-Caching, and TLOD first to maintain stable headroom.",
+    sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
+  },
+  "/career-roi-calculator": {
+    label: "Career ROI Calculator",
+    answer:
+      "Estimate net hourly income and break-even flight hours for Career Mode aircraft using editable baseline prices (including the discounted starter C172, Vision Jet G2, and Pilatus PC-12 NGX). Always adjust values to match your live marketplace.",
+    sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
+  },
+  "/career-companies-guide": {
+    label: "Career Companies Guide",
+    answer:
+      "Never sell your first heavily discounted used Cessna 172 (~25,950 Cr) — replacing it later costs full market price (~490k–500k Cr). Scale steadily toward the Pilatus PC-12 NGX for Medium Cargo and VIP routes.",
+    sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
+  },
+  "/vram-stutter-fix": {
+    label: "VRAM Stutter Fix",
+    answer:
+      "If frame times spike when turning your camera at busy airports, VRAM is spilling into system RAM. Drop Texture Resolution one tier, reduce Off-Screen Terrain Pre-Caching to Medium, and monitor actual dedicated memory usage.",
+    sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
+  },
+  "/vr-openxr-guide": {
+    label: "VR OpenXR Guide",
+    answer:
+      "VR doubles rendering workload and amplifies VRAM pressure. Prioritize native runtime stability, modest TLOD (50–100), Medium clouds, and DLSS Quality/Balanced before increasing headset resolution.",
+    sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
+  },
+  "/autofps-presets": {
+    label: "AutoFPS Presets",
+    answer:
+      "Dynamic TLOD/OLOD scaling keeps airport approach FPS smooth while letting terrain detail climb automatically above 2,000–3,000 ft AGL where GPU pressure eases.",
+    sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
+  },
+  "/rtx-40-50-settings": {
+    label: "RTX 40/50 Settings",
+    answer:
+      "RTX 40 and 50 GPUs with 12–24 GB VRAM can pair DLSS Quality with Frame Generation on flat displays; keep VRAM headroom above 10% so heavy add-on airports never stall the pipeline.",
+    sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
+  },
+  "/controls-hotas-mapping": {
+    label: "HOTAS & Rudder Mapping",
+    answer:
+      "Back up bindings by aircraft category (Single Prop, Turboprop, Airliner, Helicopter) because MSFS 2024 supports per-airframe control profiles.",
+    sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
+  },
+  "/pc-crash-troubleshooting": {
+    label: "PC Crash Troubleshooting",
+    answer:
+      "When CTDs occur after updates, temporarily rename your Community folder, clear GPU shader cache, and test a default Cessna 172 at a rural airstrip before re-enabling add-ons.",
+    sources: [["Microsoft Flight Simulator 2024 on Steam", "https://store.steampowered.com/app/2537590/"]],
+  },
+} as const;
